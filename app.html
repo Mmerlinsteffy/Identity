@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Fetch Api</title>
+        <style>
+            .center{
+                display: block;
+                margin-left: auto;
+                margin-right: auto;
+                margin-top: 45px;
+                width: 25%;
+            }
+            .background{
+                background-color: blueviolet;
+                width: 400px;
+                margin: auto;
+                border-radius: 100px;
+            }
+            .card{
+                background-color: aquamarine;
+                box-shadow: 0 4px 8px 0 rgba(0, 0,0, 0.2);
+                border-radius: 60px;
+                box-sizing: 30px;
+                transition: 0.3s;
+            }
+            .img{
+                border: 100px;
+            }
+        </style>
+        </head>
+        <body>
+            <center>
+                <div class="card">
+                <div id="image">
+                    <img src="Untitled.jpeg" alt="" class="center">
+                </div>
+                <h1>MASTER OF COMPUTER APPLICATION</h1>
+                <h3 id="uname"> Name:</h3>
+                <h3 id="roll">RollNo:</h3>
+                <h3 id="dob">DOB:</h3>
+                <h3 id="percent">Percentage:</h3>
+                <button onclick="fetchapi()">fetch API</button>
+                </div>
+            </center>
+        <script>
+            function fetchapi(){
+            var name=document.getElementById("uname");
+            var roll=document.getElementById("roll");
+            var dob=document.getElementById("dob");
+            var percent=document.getElementById("percent");
+            name.textContent="Name:xxx";
+            roll.textContent="RollNo:90";
+            dob.textContent="DOB:7-04-2000";
+            percent.textContent="Percentage:90%";
+            }
+        </script>
+        </body>
+    
+</html>
